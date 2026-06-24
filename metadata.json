@@ -1,0 +1,6 @@
+{
+  "name": "Kermanshah Weather",
+  "description": "برنامه هواشناسی هوشمند و پیشرفته کرمانشاه با پشتیبانی از هوش مصنوعی و اطلاعات زنده",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
